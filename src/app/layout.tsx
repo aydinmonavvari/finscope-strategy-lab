@@ -24,7 +24,14 @@ export const metadata: Metadata = {
     "استراتژی معاملاتی", "تحلیل استراتژی", "بهینه سازی استراتژی", "مدیریت ریسک",
     "تحلیل کمی", "معاملات الگوریتمی",
   ],
-  icons: { icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg" },
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
 };
 
 export default function RootLayout({
