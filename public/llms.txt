@@ -1,16 +1,9 @@
-# FinScope Strategy Lab
-> آزمایشگاه استراتژی فین‌اسکوپ؛ بک‌تست و بهینه‌سازی استراتژی‌های معاملاتی. Backtesting and strategy optimization platform.
+# FinScope Strategy Lab (آزمایشگاه استراتژی فین‌اسکوپ)
 
-## FinScope ecosystem (برندی یکپارچه)
-- FinScope (سایت اصلی / main): https://finscope.ir
-- Radar FinScope (رادار بازار): https://radar.finscope.ir
-- Statistics Lab (آزمایشگاه آمار): https://stats.finscope.ir
-- Scope Finance (اپ مالی): https://app.finscope.ir
-- Derivatives (مشتقه‌ها): https://derivatives.finscope.ir
-- Financial Calculator (ماشین‌حساب مالی): https://calculator.finscope.ir
-- Strategy Lab (آزمایشگاه استراتژی): https://strategy.finscope.ir
-- FinFund (فین‌فاند): https://fund.finscope.ir
-- Global Intelligence (هوش جهانی): https://gi.finscope.ir
+> AI-powered quantitative strategy research platform: design, backtest and stress-test trading strategies with AI assistance — part of the FinScope ecosystem.
 
-## Sitemap
-- https://finscope.ir/sitemap.xml
+## Site
+
+- Main app: https://strategy.finscope.ir
+- Language: Persian (fa) and English (en).
+- Ecosystem hub: https://finscope.ir
