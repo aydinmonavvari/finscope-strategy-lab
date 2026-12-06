@@ -184,9 +184,8 @@ function SidebarContent({ onNavClick }: { onNavClick?: () => void }) {
               transition={{ duration: 0.2 }}
               className="flex items-center justify-center"
             >
-              <span className="text-lg font-bold tracking-tight text-[#19C37D] finscope-text-glow">
-                FS
-              </span>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/logo.svg" alt="لوگوی فین‌اسکوپ" className="h-6 w-6 object-contain" />
             </motion.div>
           ) : (
             <motion.div
@@ -195,8 +194,10 @@ function SidebarContent({ onNavClick }: { onNavClick?: () => void }) {
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: -10 }}
               transition={{ duration: 0.2 }}
-              className="flex flex-col overflow-hidden"
+              className="flex items-center gap-2 overflow-hidden"
             >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/logo.svg" alt="لوگوی فین‌اسکوپ" className="h-7 w-7 shrink-0 object-contain" />
               <span className="text-base font-bold tracking-tight text-[#19C37D] finscope-text-glow">
                 FinScope
               </span>
