@@ -7,7 +7,10 @@ export async function GET() {
       orderBy: { updatedAt: 'desc' },
       take: 50,
     });
-    return NextResponse.json({ success: true, data: strategies });
+    return NextResponse.json({ success: true, data: strategies }, {
+      // بودجه CPU پلن رایگان: کاتالوگ عمومی استراتژی‌ها از کش لبه سرو می‌شود
+      headers: { 'Cache-Control': 'public, s-maxage=60, stale-while-revalidate=300' },
+    });
   } catch {
     return NextResponse.json({ success: true, data: [] });
   }
